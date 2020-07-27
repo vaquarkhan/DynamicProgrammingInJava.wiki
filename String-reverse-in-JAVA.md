@@ -1,4 +1,7 @@
-			/**
+			import java.util.stream.Collectors;
+                        import java.util.stream.Stream;
+
+                        /**
 			 * Given a string ,return a new string with the reversed order of characters
 			 * revere('apple')==='elppa' 
 			 * reverse('hello')=== 'olleh'
@@ -79,5 +82,10 @@
 
 					return new String(r);
 				}
-
-			}
+                               private static String method5(String str) {
+		                  return Stream.of(str)
+                                         .map(word -> new StringBuilder(word)
+                                         .reverse())
+                                         .collect(Collectors.joining(" "));
+	}
+     }

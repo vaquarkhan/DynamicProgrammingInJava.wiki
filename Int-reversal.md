@@ -3,12 +3,17 @@
 
 
 
-       public static int reverseInt(int original_number) {
-         int reversed_number = 0;
-            while (original_number > 0) {
-               int last_digit = original_number % 10;
-               original_number = original_number / 10;
-               reversed_number = reversed_number * 10 + last_digit;    
-            }
-          return reversed_number;
-      }
+       public static  int reverseInt(int input) {
+	    long reversedNum = 0;
+	    long input_long = input;
+
+	    while (input_long != 0) {
+	        reversedNum = reversedNum * 10 + input_long % 10;
+	        input_long = input_long / 10;
+	    }
+
+	    if (reversedNum > Integer.MAX_VALUE || reversedNum < Integer.MIN_VALUE) {
+	        throw new IllegalArgumentException();
+	    }
+	    return (int) reversedNum;
+	}

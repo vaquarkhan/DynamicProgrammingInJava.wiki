@@ -14,6 +14,11 @@
 				System.out.println(maxChar(str));
 				System.out.println(maxChar(str1));
 				System.out.println(maxChar(str2));
+                                //
+                                System.out.println(maxChar1(str));
+				System.out.println(maxChar1(str1));
+				System.out.println(maxChar1(str2));
+
 
 
 			}
@@ -49,6 +54,16 @@
 					}
 				}
 
+				return maxChar;
+			}
+			private static char maxChar1(String str) {
+				Map charMap = new TreeMap();
+				for (Character c : str.toCharArray()) {
+					charMap.put(str.chars().filter(ch -> ch == c).count(), c);
+				}
+
+				char maxChar = 0;
+				maxChar = (char) ((TreeMap) charMap).lastEntry().getValue();
 				return maxChar;
 			}
 

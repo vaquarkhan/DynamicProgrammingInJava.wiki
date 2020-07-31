@@ -19,5 +19,7 @@ if the chunk size is 4,
 
              [1,2,3,4] and [5]
 
+
+- https://www.codechef.com/DI15R080/problems/MINMAXTF
 -------------------------------
 

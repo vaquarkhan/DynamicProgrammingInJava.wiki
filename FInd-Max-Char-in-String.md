@@ -22,7 +22,7 @@
 
 
 			}
-
+                       //Sol 1 with Hashmap
 			private static char maxChar(String str) {
 				Map charMap = new HashMap();
 
@@ -56,6 +56,7 @@
 
 				return maxChar;
 			}
+                       //Sol 2 TreeMap
 			private static char maxChar1(String str) {
 				Map charMap = new TreeMap();
 				for (Character c : str.toCharArray()) {

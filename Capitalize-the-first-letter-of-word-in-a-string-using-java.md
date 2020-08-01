@@ -31,5 +31,5 @@
 
 --------------------
 
- - \\s - matches single whitespace character
- - \\s+ - matches sequence of one or more whitespace characters.
+ - \\\s - matches single whitespace character
+ - \\\s+ - matches sequence of one or more whitespace characters.
